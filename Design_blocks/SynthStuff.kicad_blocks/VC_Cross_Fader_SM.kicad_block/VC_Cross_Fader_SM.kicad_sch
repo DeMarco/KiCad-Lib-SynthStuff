@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "adc74c1c-f5e5-4ae8-af0d-323119df1d72")
+	(uuid "333d5085-9fda-4a57-8976-c49b315e064e")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Amplifier_Operational:TL072"
@@ -5701,7 +5701,7 @@
 				)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "90k9"
 			(at 222.25 34.29 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6928,7 +6928,7 @@
 				)
 			)
 		)
-		(property "Value" "82k"
+		(property "Value" "10k"
 			(at 222.25 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6963,6 +6963,16 @@
 		(property "Description" "Resistor, US symbol"
 			(at 222.25 133.35 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 222.25 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8280,7 +8290,7 @@
 				)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "10k"
 			(at 203.2 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8964,7 +8974,7 @@
 				)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "10k"
 			(at 203.2 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9400,7 +9410,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "90k9"
 			(at 212.09 204.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11995,7 +12005,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "90k9"
 			(at 212.09 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12635,7 +12645,7 @@
 				)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "90k9"
 			(at 222.25 173.99 90)
 			(show_name no)
 			(do_not_autoplace no)
